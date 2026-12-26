@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T04:51:46Z",
+  "generated_at_utc": "2026-12-26T11:29:17Z",
   "source": {
     "owner": "SAP-samples",
     "repo": "btp-service-metadata",
@@ -7,16 +7,9 @@
     "start_path": "v1/developer",
     "head_sha": "ec0bcfdfa0784e89817c9ca43f802f81a538b567"
   },
-  "count": 606,
-  "errors": 0,
+  "count": 421,
+  "errors": 185,
   "services": [
-    {
-      "metadata": "{\"name\": \"3dvisualization\", \"description\": \"SAP 3D Visual Enterprise, Cloud Edition\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/CP_3D_Visualization/Cloud/en-US\"}",
-      "path": "v1/developer/3dvisualization.json",
-      "sha": "6be8bb85acb465d1b59cd91c0d9ab489e2603671",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/3dvisualization.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/3dvisualization.json"
-    },
     {
       "metadata": "{\"name\": \"abap-solution\", \"description\": \"ABAP Solution\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/BTP/65de2977205c403bbc107264b8eccf4b/195031ff8f484b51af16fe392ec2ae6e.html\"}",
       "path": "v1/developer/abap-solution.json",
@@ -30,34 +23,6 @@
       "sha": "6324f140eea0bd6478e0e9f1025f91c1dac269b5",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/abap-trial.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/abap-trial.json"
-    },
-    {
-      "metadata": "{\"name\": \"abap\", \"description\": \"ABAP environment\", \"deprecated\": true, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/abap-environment\"}",
-      "path": "v1/developer/abap.json",
-      "sha": "411d801ce37f0de158022db1755f62b96493c146",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/abap.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/abap.json"
-    },
-    {
-      "metadata": "{\"name\": \"abapcp-web-router\", \"description\": \"Get web access to your instances in the ABAP Environment including access to administrative UIs.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/BTP/65de2977205c403bbc107264b8eccf4b/98928b0941294c74b946cdcefca9b047.html\"}",
-      "path": "v1/developer/abapcp-web-router.json",
-      "sha": "a74109eda6d6680831c6a951a1497a2a4fc73507",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/abapcp-web-router.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/abapcp-web-router.json"
-    },
-    {
-      "metadata": "{\"name\": \"account-engagement\", \"description\": \"SAP Emarsys, account engagement option\", \"deprecated\": false, \"link\": \"https://help.sap.com/mktb2e\"}",
-      "path": "v1/developer/account-engagement.json",
-      "sha": "d481a51427ec79ba61340cd16b4ad43715daedcd",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/account-engagement.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/account-engagement.json"
-    },
-    {
-      "metadata": "{\"name\": \"ads-configui\", \"description\": \"Forms Service by Adobe\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/protected/index.html#/serviceCatalog/forms-service-by-adobe\"}",
-      "path": "v1/developer/ads-configui.json",
-      "sha": "44d891744b6160d92f47b73bd8eb95bc767b8663",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/ads-configui.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ads-configui.json"
     },
     {
       "metadata": "{\"name\": \"ads\", \"description\": \"Forms Service by Adobe\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/protected/index.html#/serviceCatalog/forms-service-by-adobe\"}",
@@ -74,32 +39,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/adsrestapi.json"
     },
     {
-      "metadata": "{\"name\": \"advanced-solution-bundling\", \"description\": \"SAP Advanced Solution Bundling\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_ADVANCED_SOLUTION_BUNDLING\"}",
-      "path": "v1/developer/advanced-solution-bundling.json",
-      "sha": "b4afc0fd172186a1902ebcfc9d6f616adfb232e6",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/advanced-solution-bundling.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/advanced-solution-bundling.json"
-    },
-    {
-      "metadata": "{\"name\": \"aem-validation-service\", \"description\": \"Advanced event mesh for SAP Integration Suite is a complete event streaming, event management, and monitoring platform that incorporates best practices, expertise, and technology for event-driven architecture (EDA) on a single platform.\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/advanced-event-mesh\"}",
-      "path": "v1/developer/aem-validation-service.json",
-      "sha": "0f301e124d0cccf8a486eabe57bb727f672fe1c8",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/aem-validation-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/aem-validation-service.json"
-    },
-    {
       "metadata": "{\"name\": \"afc-api-service\", \"description\": \"SAP Advanced Financial Closing\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/AFC\"}",
       "path": "v1/developer/afc-api-service.json",
       "sha": "bd5ba1ce66b26631ce0e37b2d5b4eaeaa5458465",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/afc-api-service.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/afc-api-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"afc-production\", \"description\": \"SAP Advanced Financial Closing\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/AFC\"}",
-      "path": "v1/developer/afc-production.json",
-      "sha": "6e89f3c705d99855d50dccd840ac820c1a159a51",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/afc-production.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/afc-production.json"
     },
     {
       "metadata": "{\"name\": \"agricultural-origination-portal-api\", \"description\": \"Agricultural Origination Portal provides information on business transactions like contracts, deliveries, inventory and settlements in a modern, state of the art digitized way through a portal running on laptops and mobile devices\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/23f2f370a8454a9f9fe6167273bc4a10/SHIP/en-US/7b09f01b1c674abd80ada7f314366220.html\"}",
@@ -123,25 +67,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ai-launchpad.json"
     },
     {
-      "metadata": "{\"name\": \"aicore\", \"description\": \"SAP AI Core\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/index.html#/serviceCatalog/sap-ai-core\"}",
-      "path": "v1/developer/aicore.json",
-      "sha": "c21e08b0cfb7c1221eeee4f3cbe76b8d89daec1e",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/aicore.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/aicore.json"
-    },
-    {
       "metadata": "{\"name\": \"ain\", \"description\": \"SAP Business Network Asset Collaboration\", \"deprecated\": false, \"link\": \"https://help.sap.com/ain\"}",
       "path": "v1/developer/ain.json",
       "sha": "0a568d7a9f6ec455f03671bcf4fa74ee74a3eea3",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/ain.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ain.json"
-    },
-    {
-      "metadata": "{\"name\": \"ain_api_live\", \"description\": \"SAP Business Network for Asset Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_ASSET_INTELLIGENCE_NETWORK\"}",
-      "path": "v1/developer/ain_api_live.json",
-      "sha": "b382d3ab3d5a109b7fb7569235a5b0f03fc1be06",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/ain_api_live.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ain_api_live.json"
     },
     {
       "metadata": "{\"name\": \"ain_live\", \"description\": \"SAP Business Network Asset Collaboration\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_ASSET_INTELLIGENCE_NETWORK\"}",
@@ -151,53 +81,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ain_live.json"
     },
     {
-      "metadata": "{\"name\": \"alert-notification\", \"description\": \"Alert Notification Service\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/#/serviceCatalog/alert-notification\"}",
-      "path": "v1/developer/alert-notification.json",
-      "sha": "2456261060acd1ff3cd3f1258ee0f5a99582cd4d",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/alert-notification.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/alert-notification.json"
-    },
-    {
-      "metadata": "{\"name\": \"alm-ts\", \"description\": \"Cloud Transport Management\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/cloud-transport-management\"}",
-      "path": "v1/developer/alm-ts.json",
-      "sha": "b8ec6235b93b016dd25461647c13cf5c73688fdd",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/alm-ts.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/alm-ts.json"
-    },
-    {
       "metadata": "{\"name\": \"analytics-planning-osb\", \"description\": \"Get the most value from your data, deliver trusted insights, and extend planning and analysis across your enterprise.\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/index.html#/serviceCatalog/sap-analytics-cloud\"}",
       "path": "v1/developer/analytics-planning-osb.json",
       "sha": "0fa56a4a4f9adbbcb42b879a222c14e381433f66",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/analytics-planning-osb.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/analytics-planning-osb.json"
-    },
-    {
-      "metadata": "{\"name\": \"api-management-apiportal\", \"description\": \"API Management, API portal\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_CLOUD_PLATFORM_API_MANAGEMENT\"}",
-      "path": "v1/developer/api-management-apiportal.json",
-      "sha": "c3a4be81afc1df7b165ca7c80277aa5875623c4c",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/api-management-apiportal.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/api-management-apiportal.json"
-    },
-    {
-      "metadata": "{\"name\": \"api-management-devportal\", \"description\": \"API Management technology helps you to share digital assets and enables consumption of these assets in new user interfaces. API Business Hub Enterprise application provides a common platform for application developers to consume APIs. It offers capabilities for onboarding application developers, exploring and testing APIs, and creating and subscribing to applications.\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_CLOUD_PLATFORM_API_MANAGEMENT\"}",
-      "path": "v1/developer/api-management-devportal.json",
-      "sha": "d30149ec31071c5cc886ff93359e038e78149bff",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/api-management-devportal.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/api-management-devportal.json"
-    },
-    {
-      "metadata": "{\"name\": \"api-management\", \"description\": \"API Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/doc/55b4cf1c4ea04d4bbd6178c3d0ea75de/\"}",
-      "path": "v1/developer/api-management.json",
-      "sha": "24776600bcca0648b45c5bfb870f25825136837c",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/api-management.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/api-management.json"
-    },
-    {
-      "metadata": "{\"name\": \"api-service\", \"description\": \"Provides access to procurement data warehouse service.\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/api-service.json\"}",
-      "path": "v1/developer/api-service.json",
-      "sha": "ddc5816ed082160213f3b5fc2759ed701fe40d80",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/api-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/api-service.json"
     },
     {
       "metadata": "{\"name\": \"apimanagement-apiportal-trial\", \"description\": \"API Management, API portal\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/BTP/66d066d903c2473f81ec33acfe2ccdb4/e765066197904519a730c3bca40f28b0.html\"}",
@@ -221,34 +109,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/apimanagement-devportal-trial.json"
     },
     {
-      "metadata": "{\"name\": \"apimanagement-devportal\", \"description\": \"API Management, developer portal\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/BTP/66d066d903c2473f81ec33acfe2ccdb4/e765066197904519a730c3bca40f28b0.html\"}",
-      "path": "v1/developer/apimanagement-devportal.json",
-      "sha": "d103356aa93205386195a47c9ef8b3cc76920a8d",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/apimanagement-devportal.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/apimanagement-devportal.json"
-    },
-    {
-      "metadata": "{\"name\": \"apm-flp-live\", \"description\": \"SAP Asset Performance Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_APM\"}",
-      "path": "v1/developer/apm-flp-live.json",
-      "sha": "90d62093fe13ed2dd38ea96bc6a526d38411a477",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/apm-flp-live.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/apm-flp-live.json"
-    },
-    {
-      "metadata": "{\"name\": \"apm\", \"description\": \"SAP Asset Performance Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_APM/1bb12075258a41e1a024d28a6ddfe246/0328318b0e5e4bca9ecf96af8723f849.html\"}",
-      "path": "v1/developer/apm.json",
-      "sha": "610d42f3dc30bda5b2d37fc7273f8e4cadd3050a",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/apm.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/apm.json"
-    },
-    {
-      "metadata": "{\"name\": \"app-front\", \"description\": \"Application Frontend Service\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/application-frontend-service/application-frontend-service\"}",
-      "path": "v1/developer/app-front.json",
-      "sha": "0794974ac5edbf9c3eb31692207c8dc3f76d37f0",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/app-front.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/app-front.json"
-    },
-    {
       "metadata": "{\"name\": \"application-frontend\", \"description\": \"Application Frontend Service\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/application-frontend-service/application-frontend-service\"}",
       "path": "v1/developer/application-frontend.json",
       "sha": "64353f331f3fc0d00202fc827653ca0ce289009a",
@@ -261,13 +121,6 @@
       "sha": "8e5a6fc3b67903fc1922b4672135fe4ec0aa72e3",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/application-logs.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/application-logs.json"
-    },
-    {
-      "metadata": "{\"name\": \"application-vulnerability-report-service\", \"description\": \"Application Vulnerability Report\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/application-vulnerability-report\"}",
-      "path": "v1/developer/application-vulnerability-report-service.json",
-      "sha": "d61be4c00d018e19581cc47d68a551983df49d9f",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/application-vulnerability-report-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/application-vulnerability-report-service.json"
     },
     {
       "metadata": "{\"name\": \"application-vulnerability-report\", \"description\": \"Application Vulnerability Report\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/application-vulnerability-report\"}",
@@ -303,13 +156,6 @@
       "sha": "bf35754cf6561c9d0d89cacef15a237bea71760b",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/aspm_api_live.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/aspm_api_live.json"
-    },
-    {
-      "metadata": "{\"name\": \"aspm_live\", \"description\": \"SAP Asset Strategy and Performance Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_ASSET_STRATEGY_AND_PERFORMANCE_MANAGEMENT\"}",
-      "path": "v1/developer/aspm_live.json",
-      "sha": "ceb4fb0bb4dd8003ca8c447f1b61a2c3b1a1d262",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/aspm_live.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/aspm_live.json"
     },
     {
       "metadata": "{\"name\": \"asset-central\", \"description\": \"Asset Central Foundation\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/asset-central.json\"}",
@@ -354,39 +200,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/auditlog.json"
     },
     {
-      "metadata": "{\"name\": \"automationpilot-service\", \"description\": \"Automation Pilot\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/#/serviceCatalog/automation-pilot\"}",
-      "path": "v1/developer/automationpilot-service.json",
-      "sha": "c5de6bfd23b5a71e7a0e7d72c36cb3c2ec724063",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/automationpilot-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/automationpilot-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"automationpilot\", \"description\": \"Automation Pilot\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/#/serviceCatalog/automation-pilot\"}",
-      "path": "v1/developer/automationpilot.json",
-      "sha": "d79545bb5ed126b108292f451a1aa17196d4e57d",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/automationpilot.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/automationpilot.json"
-    },
-    {
-      "metadata": "{\"name\": \"autoscaler\", \"description\": \"Application Autoscaler\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/#/serviceCatalog/application-autoscaler\"}",
-      "path": "v1/developer/autoscaler.json",
-      "sha": "e0af020b18c6c8fb447a49fbd98f0bfce37b0d8d",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/autoscaler.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/autoscaler.json"
-    },
-    {
       "metadata": "{\"name\": \"Backend-service\", \"description\": \"Backend Service\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/70dea311943a4ab99f903ccc584225f6/Cloud/en-US\"}",
       "path": "v1/developer/backend-service.json",
       "sha": "f980b3faca415c20a99c15983f59772460476756",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/backend-service.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/backend-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"bmb-app\", \"description\": \"Synchronize business process models between SAP Signavio Process Manager and SAP Solution Manager\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/bmb-app.json\"}",
-      "path": "v1/developer/bmb-app.json",
-      "sha": "ccf92473907cea97ca9a0609debc678fbfd8c032",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/bmb-app.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/bmb-app.json"
     },
     {
       "metadata": "{\"name\": \"bnc-nss\", \"description\": \"SBN NSS Service\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/bnc-nss.json\"}",
@@ -396,39 +214,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/bnc-nss.json"
     },
     {
-      "metadata": "{\"name\": \"brh-integration-prodvalidation\", \"description\": \"SAP Batch Release Hub for Life Sciences ProdValidation\", \"deprecated\": false, \"link\": \"https://help.sap.com/brh\"}",
-      "path": "v1/developer/brh-integration-prodvalidation.json",
-      "sha": "d22f432247d54d1a8e9fa30266d027750b8dff14",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/brh-integration-prodvalidation.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/brh-integration-prodvalidation.json"
-    },
-    {
-      "metadata": "{\"name\": \"brh-integration-validation\", \"description\": \"SAP Batch Release Hub for Life Sciences Validation\", \"deprecated\": false, \"link\": \"https://help.sap.com/brh\"}",
-      "path": "v1/developer/brh-integration-validation.json",
-      "sha": "343f84905b4f37b51a780f622e7f47bb2058b14e",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/brh-integration-validation.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/brh-integration-validation.json"
-    },
-    {
-      "metadata": "{\"name\": \"brh-integration\", \"description\": \"SAP Batch Release Hub for Life Sciences\", \"deprecated\": false, \"link\": \"https://help.sap.com/brh\"}",
-      "path": "v1/developer/brh-integration.json",
-      "sha": "90e983806fd26d4caf08e353634e045818e23235",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/brh-integration.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/brh-integration.json"
-    },
-    {
       "metadata": "{\"name\": \"brh-prodvalidation\", \"description\": \"SAP Batch Release Hub for Life Sciences ProdValidation\", \"deprecated\": false, \"link\": \"https://help.sap.com/brh\"}",
       "path": "v1/developer/brh-prodvalidation.json",
       "sha": "6366e815cb4a06becf99cfaeb73658402449c765",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/brh-prodvalidation.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/brh-prodvalidation.json"
-    },
-    {
-      "metadata": "{\"name\": \"brh-validation\", \"description\": \"SAP Batch Release Hub for Life Sciences Validation\", \"deprecated\": false, \"link\": \"https://help.sap.com/brh\"}",
-      "path": "v1/developer/brh-validation.json",
-      "sha": "85831eb078b1dcb749b91978361fe4184ed56d71",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/brh-validation.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/brh-validation.json"
     },
     {
       "metadata": "{\"name\": \"brh\", \"description\": \"SAP Batch Release Hub for Life Sciences\", \"deprecated\": false, \"link\": \"https://help.sap.com/brh\"}",
@@ -445,34 +235,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/broker-reconciliation-cm.json"
     },
     {
-      "metadata": "{\"name\": \"broker-reconciliation-integration-service\", \"description\": \"SAP Broker Reconciliation for Commodity Derivatives\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_BROKER_RECONCILIATION_FOR_COMMODITY_DERIVATIVES/7bfca8961b5a47999d733b7c8ea446f6/6f3d9131905547c79152aa0bb949dafa.html\"}",
-      "path": "v1/developer/broker-reconciliation-integration-service.json",
-      "sha": "18b4cbab2ce8a377e9b367d3b61386c89a5f205c",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/broker-reconciliation-integration-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/broker-reconciliation-integration-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"broker-reconciliation\", \"description\": \"SAP Broker Reconciliation for Commodity Derivatives\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_BROKER_RECONCILIATION_FOR_COMMODITY_DERIVATIVES/SHIP/en-US\"}",
-      "path": "v1/developer/broker-reconciliation.json",
-      "sha": "7c2bb15f0693d30f01c07f8c7a8f6fd86f8b66d5",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/broker-reconciliation.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/broker-reconciliation.json"
-    },
-    {
-      "metadata": "{\"name\": \"build-code\", \"description\": \"SAP Build Code\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/build_code\"}",
-      "path": "v1/developer/build-code.json",
-      "sha": "68870f2cd4cfd5217506d1e8cfe7122f37364aa4",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/build-code.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/build-code.json"
-    },
-    {
-      "metadata": "{\"name\": \"build-workzone-advanced\", \"description\": \"SAP Build Work Zone, advanced edition\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/index.html#/serviceCatalog/sap-build-work-zone-advanced-edition\"}",
-      "path": "v1/developer/build-workzone-advanced.json",
-      "sha": "d10b3cfd184c0923d53b5f5785f9f06cd5d267c0",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/build-workzone-advanced.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/build-workzone-advanced.json"
-    },
-    {
       "metadata": "{\"name\": \"build-workzone-standard\", \"description\": \"Provides users with a central point of access to applications from different sources.\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/index.html#/serviceCatalog/sap-build-work-zone-standard-edition\"}",
       "path": "v1/developer/build-workzone-standard.json",
       "sha": "61effeeae67a4c93002445dcd75124425fac08b5",
@@ -485,13 +247,6 @@
       "sha": "61fba6ebc54032b62fb009f96ac36c85caf28d86",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/business-entity-recognition-trial.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/business-entity-recognition-trial.json"
-    },
-    {
-      "metadata": "{\"name\": \"business-entity-recognition\", \"description\": \"Business Entity Recognition\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/business-entity-recognition\"}",
-      "path": "v1/developer/business-entity-recognition.json",
-      "sha": "af58466d92604f3f7143cfc2b975217ca28be9a0",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/business-entity-recognition.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/business-entity-recognition.json"
     },
     {
       "metadata": "{\"name\": \"business-rules\", \"description\": \"Business Rules\", \"deprecated\": false, \"link\": \"https://api.sap.com/package/SAPCPBusinessRulesAPIs?section=OVERVIEW\"}",
@@ -508,46 +263,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/c21.json"
     },
     {
-      "metadata": "{\"name\": \"c4-distributed-order-management-app\", \"description\": \"SAP Order Management Foundation\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_EM\"}",
-      "path": "v1/developer/c4-distributed-order-management-app.json",
-      "sha": "9220b0c3a5db1b26ce9f3882e8d16fe9f11975ac",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/c4-distributed-order-management-app.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/c4-distributed-order-management-app.json"
-    },
-    {
-      "metadata": "{\"name\": \"c4-distributed-order-management\", \"description\": \"SAP Order Management Foundation\", \"deprecated\": false, \"link\": \"https://help.sap.com/doc/65309ba6056d4d6c8dc40195ec4b3074/\"}",
-      "path": "v1/developer/c4-distributed-order-management.json",
-      "sha": "b3e0e8d4404cca44c3b1c13fc9d451b4244c6ce7",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/c4-distributed-order-management.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/c4-distributed-order-management.json"
-    },
-    {
-      "metadata": "{\"name\": \"c4re-api\", \"description\": \"SAP Cloud for Real Estate, location management option\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_CLOUD_FOR_REAL_ESTATE\"}",
-      "path": "v1/developer/c4re-api.json",
-      "sha": "8992014d4f6b9f864ce1e4e0f81d2d62b04c1b0d",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/c4re-api.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/c4re-api.json"
-    },
-    {
-      "metadata": "{\"name\": \"c4re\", \"description\": \"SAP Cloud for Real Estate, location management option\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_CLOUD_FOR_REAL_ESTATE\"}",
-      "path": "v1/developer/c4re.json",
-      "sha": "29a114549042b6d5faa404748d31ebe0deb360d1",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/c4re.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/c4re.json"
-    },
-    {
       "metadata": "{\"name\": \"c4u-foundation-mcm-api\", \"description\": \"SAP Cloud for Utilities Foundation MCM\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/Cloud_for_Utilities_Foundation/Cloud\"}",
       "path": "v1/developer/c4u-foundation-mcm-api.json",
       "sha": "610cfff4c2423972b5e81b9688ffa71055308241",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/c4u-foundation-mcm-api.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/c4u-foundation-mcm-api.json"
-    },
-    {
-      "metadata": "{\"name\": \"c4u-foundation-mcm\", \"description\": \"SAP Cloud for Utilities Foundation MCM\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/Cloud_for_Utilities_Foundation/Cloud\"}",
-      "path": "v1/developer/c4u-foundation-mcm.json",
-      "sha": "7648a388ba6b76766fdfaa4f44e5d815fc20fcb8",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/c4u-foundation-mcm.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/c4u-foundation-mcm.json"
     },
     {
       "metadata": "{\"name\": \"c4u-foundation-retailer-api\", \"description\": \"SAP Cloud for Utilities Foundation Retailer\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/Cloud_for_Utilities_Foundation\"}",
@@ -564,39 +284,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/c4u-foundation-retailer.json"
     },
     {
-      "metadata": "{\"name\": \"cai-service-prod\", \"description\": \"Credit Integration\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_S4HANA_FINANCE_CLOUD_FOR_CREDIT_INTEGRATION/1.0/en-US\"}",
-      "path": "v1/developer/cai-service-prod.json",
-      "sha": "a16fc79d3342342c86acd0241d7d7c5528131a73",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cai-service-prod.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cai-service-prod.json"
-    },
-    {
-      "metadata": "{\"name\": \"cai-service-test\", \"description\": \"Credit Integration Test\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_S4HANA_FINANCE_CLOUD_FOR_CREDIT_INTEGRATION/1.0/en-US\"}",
-      "path": "v1/developer/cai-service-test.json",
-      "sha": "4a8c5bc4994e801f7f47acdd8570c88b837fd6e6",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cai-service-test.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cai-service-test.json"
-    },
-    {
-      "metadata": "{\"name\": \"calm\", \"description\": \"Stub for automating SPC engagement\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/calm.json\"}",
-      "path": "v1/developer/calm.json",
-      "sha": "da57f590038574108d88eca0e97860289ba44c5d",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/calm.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/calm.json"
-    },
-    {
       "metadata": "{\"name\": \"cash-application-for-contract-accounting\", \"description\": \"Cash Application, add-on for contract accounting\", \"deprecated\": false, \"link\": \"https://help.sap.com/ficacashapp\"}",
       "path": "v1/developer/cash-application-for-contract-accounting.json",
       "sha": "4f65043c87dda159a4bdf3c5d20c8a58e5a6336c",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cash-application-for-contract-accounting.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cash-application-for-contract-accounting.json"
-    },
-    {
-      "metadata": "{\"name\": \"category-management-api\", \"description\": \"SAP Ariba Category Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/CATMAN\"}",
-      "path": "v1/developer/category-management-api.json",
-      "sha": "7c99d7533de01a7f741fb60b74c252728798ccc5",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/category-management-api.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/category-management-api.json"
     },
     {
       "metadata": "{\"name\": \"categorymanagement-o2-s2\", \"description\": \"Provides tools and data insights across all phases of category strategy development and execution.\", \"deprecated\": false, \"link\": \"https://community.sap.com/search/?ct=blog&q=SAP%20Ariba%20Category%20Management\"}",
@@ -620,60 +312,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ccpapibroker-prod.json"
     },
     {
-      "metadata": "{\"name\": \"ccpapibroker-test\", \"description\": \"S/4HANA Cloud for Customer Payments Test\", \"deprecated\": false, \"link\": \"https://help.sap.com/customerpayments\"}",
-      "path": "v1/developer/ccpapibroker-test.json",
-      "sha": "47255b7674a93c55cbd921bef4ceff4b97bc87d0",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/ccpapibroker-test.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ccpapibroker-test.json"
-    },
-    {
       "metadata": "{\"name\": \"ccpcustprod\", \"description\": \"S/4HANA Cloud for Customer Payments\", \"deprecated\": false, \"link\": \"https://help.sap.com/customerpayments\"}",
       "path": "v1/developer/ccpcustprod.json",
       "sha": "8288269ad754e915c9a5b6afe5be1110c6746ec4",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/ccpcustprod.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ccpcustprod.json"
-    },
-    {
-      "metadata": "{\"name\": \"ccpcusttest\", \"description\": \"S/4HANA Cloud for Customer Payments Test\", \"deprecated\": false, \"link\": \"https://help.sap.com/customerpayments\"}",
-      "path": "v1/developer/ccpcusttest.json",
-      "sha": "a34aa584c048556de6b2b9901d1320974437f125",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/ccpcusttest.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ccpcusttest.json"
-    },
-    {
-      "metadata": "{\"name\": \"ccppartnerdemo\", \"description\": \"S/4HANA Cloud for Customer Payments Test & Demo\", \"deprecated\": false, \"link\": \"https://help.sap.com/customerpayments\"}",
-      "path": "v1/developer/ccppartnerdemo.json",
-      "sha": "42a35f0da3794ea073148c260a89d16b5250176b",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/ccppartnerdemo.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ccppartnerdemo.json"
-    },
-    {
-      "metadata": "{\"name\": \"central-invoice-management-api\", \"description\": \"SAP Ariba Invoicing\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/CENTRAL_INVOICE_MANAGEMENT?state=PRODUCTION\"}",
-      "path": "v1/developer/central-invoice-management-api.json",
-      "sha": "012147861fa9c721c377796f97661682a9ed826e",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/central-invoice-management-api.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/central-invoice-management-api.json"
-    },
-    {
-      "metadata": "{\"name\": \"cgtorch-preprod\", \"description\": \"SAP Advanced Therapy Orchestration Preview\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_CGT_ORCH\"}",
-      "path": "v1/developer/cgtorch-preprod.json",
-      "sha": "6f7dbda46f30498e39c46233d501ddee79893adf",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cgtorch-preprod.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cgtorch-preprod.json"
-    },
-    {
-      "metadata": "{\"name\": \"cgtorch-preprodext\", \"description\": \"SAP Advanced Therapy Orchestration Preview Extension\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_CGT_ORCH\"}",
-      "path": "v1/developer/cgtorch-preprodext.json",
-      "sha": "d4dfaa322740463c3aada963e1b4bfaa75122a02",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cgtorch-preprodext.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cgtorch-preprodext.json"
-    },
-    {
-      "metadata": "{\"name\": \"cgtorch-prerelval\", \"description\": \"SAP Advanced Therapy Orchestration Preview Validation\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_CGT_ORCH\"}",
-      "path": "v1/developer/cgtorch-prerelval.json",
-      "sha": "a8d736e2c83d42dbd70bee250f1f778c3d090984",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cgtorch-prerelval.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cgtorch-prerelval.json"
     },
     {
       "metadata": "{\"name\": \"cgtorch\", \"description\": \"SAP Advanced Therapy Orchestration\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_CGT_ORCH\"}",
@@ -683,39 +326,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cgtorch.json"
     },
     {
-      "metadata": "{\"name\": \"cias\", \"description\": \"Cloud Integration Automation\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/cloud-integration-automation\"}",
-      "path": "v1/developer/cias.json",
-      "sha": "04efac39fb8cdd52fbc2b3f45b4e6c7e19edef95",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cias.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cias.json"
-    },
-    {
-      "metadata": "{\"name\": \"cicd-app\", \"description\": \"Continuous Integration & Delivery\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/continuous-integration--delivery?region=all\"}",
-      "path": "v1/developer/cicd-app.json",
-      "sha": "acfb3cb0414df463afa93d5162d3820f29da95d1",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cicd-app.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cicd-app.json"
-    },
-    {
-      "metadata": "{\"name\": \"cicd-service\", \"description\": \"Continuous Integration & Delivery\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/continuous-integration--delivery?region=all\"}",
-      "path": "v1/developer/cicd-service.json",
-      "sha": "23b48975ae2e4d79e916e65e4e69e3618697a982",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cicd-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cicd-service.json"
-    },
-    {
       "metadata": "{\"name\": \"cis\", \"description\": \"Cloud Management Service\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/cloud-management-service\"}",
       "path": "v1/developer/cis.json",
       "sha": "95cdc4d27c01ef06e9d187042c5ff3fc3db81ca1",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cis.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cis.json"
-    },
-    {
-      "metadata": "{\"name\": \"cloud-logging\", \"description\": \"Cloud Logging\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/cloud-logging\"}",
-      "path": "v1/developer/cloud-logging.json",
-      "sha": "2fbd76d4846a9a0869528220649deb6001d4e505",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cloud-logging.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cloud-logging.json"
     },
     {
       "metadata": "{\"name\": \"cloudforenergy-api\", \"description\": \"Establish connection to the Cloud for Energy API\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_C\"}",
@@ -746,20 +361,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cmh-service.json"
     },
     {
-      "metadata": "{\"name\": \"ComplaintHandling\", \"description\": \"SAP Complaint Handling\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_CMH/SHIP/en-US\"}",
-      "path": "v1/developer/complainthandling.json",
-      "sha": "f6e0d415dd6ec7e7d5be584331817f053aad8a72",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/complainthandling.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/complainthandling.json"
-    },
-    {
-      "metadata": "{\"name\": \"connected-products-app\", \"description\": \"Connected Products\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/PLM_EPD\"}",
-      "path": "v1/developer/connected-products-app.json",
-      "sha": "a9b0c5654888e29d03ba07464f92baa9757ace26",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/connected-products-app.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/connected-products-app.json"
-    },
-    {
       "metadata": "{\"name\": \"connected-products\", \"description\": \"Connected Products\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
       "path": "v1/developer/connected-products.json",
       "sha": "23cfa605b23e36884f66ed82a5ea934489bd27dd",
@@ -788,32 +389,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/consent-repository.json"
     },
     {
-      "metadata": "{\"name\": \"content-agent-ui\", \"description\": \"Content Agent Service\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/BTP/ae1a4f2d150d468d9ff56e13f9898e07/9d9f235a96a947f5986021bbcebcef8c.html\"}",
-      "path": "v1/developer/content-agent-ui.json",
-      "sha": "86c0d506d56e4fbf3f11d08936de1f5e87c37d6f",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/content-agent-ui.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/content-agent-ui.json"
-    },
-    {
       "metadata": "{\"name\": \"content-agent\", \"description\": \"Content Agent Service\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/content-agent\"}",
       "path": "v1/developer/content-agent.json",
       "sha": "b430a32ab97a2ed54d3901ac1e41211a21938693",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/content-agent.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/content-agent.json"
-    },
-    {
-      "metadata": "{\"name\": \"conversational-ai\", \"description\": \"SAP Conversational AI\", \"deprecated\": false, \"link\": \"https://help.sap.com/cai\"}",
-      "path": "v1/developer/conversational-ai.json",
-      "sha": "eb3312337983aeeb843a8f90a9d7df02f217e684",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/conversational-ai.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/conversational-ai.json"
-    },
-    {
-      "metadata": "{\"name\": \"copin-api\", \"description\": \"Project Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PPRM_OD\"}",
-      "path": "v1/developer/copin-api.json",
-      "sha": "574e7fa70856eb40b92725c9b95036971fb6c9dd",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/copin-api.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/copin-api.json"
     },
     {
       "metadata": "{\"name\": \"copin_demo\", \"description\": \"Project Management - Demo\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PPRM_OD\"}",
@@ -823,25 +403,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/copin_demo.json"
     },
     {
-      "metadata": "{\"name\": \"COPIN_Production\", \"description\": \"Project Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PPRM_OD\"}",
-      "path": "v1/developer/copin_production.json",
-      "sha": "4869e1691f83978e6543e30b35d1548637ce367c",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/copin_production.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/copin_production.json"
-    },
-    {
       "metadata": "{\"name\": \"cpr-production\", \"description\": \"Contract Price Renegotiation Add-on\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/CONTRACT_PRICE_RENEGOTIATION\"}",
       "path": "v1/developer/cpr-production.json",
       "sha": "d2885536181065a7d9c0ad1e13bf23caab1c5929",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cpr-production.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cpr-production.json"
-    },
-    {
-      "metadata": "{\"name\": \"cpr-service\", \"description\": \"CPR Service Broker\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cpr-service.json\"}",
-      "path": "v1/developer/cpr-service.json",
-      "sha": "44726441ca7baeecdadd326c4db5424f441b2d28",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cpr-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cpr-service.json"
     },
     {
       "metadata": "{\"name\": \"cps-administration\", \"description\": \"SAP Variant Configuration and Pricing\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/index.html#/serviceCatalog/sap-variant-configuration-and-pricing\"}",
@@ -865,20 +431,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cpservices-pricing.json"
     },
     {
-      "metadata": "{\"name\": \"cpservices-product-configuration\", \"description\": \"Variant Configuration\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/index.html#/serviceCatalog/sap-variant-configuration-and-pricing\"}",
-      "path": "v1/developer/cpservices-product-configuration.json",
-      "sha": "fb047f3bec4dd1678d5cfcd013e2dbf9672a5bda",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cpservices-product-configuration.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cpservices-product-configuration.json"
-    },
-    {
-      "metadata": "{\"name\": \"cr-cai-prod\", \"description\": \"Credit Integration\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_S4HANA_FINANCE_CLOUD_FOR_CREDIT_INTEGRATION/1.0/en-US\"}",
-      "path": "v1/developer/cr-cai-prod.json",
-      "sha": "784478322f2eabb5db7b6b0d61fd786b39e3fd20",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cr-cai-prod.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cr-cai-prod.json"
-    },
-    {
       "metadata": "{\"name\": \"cr-cai-test\", \"description\": \"Credit Integration Test\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_S4HANA_FINANCE_CLOUD_FOR_CREDIT_INTEGRATION/1.0/en-US\"}",
       "path": "v1/developer/cr-cai-test.json",
       "sha": "b294204d14ee7cd308c731fcdec92fbee1fd6898",
@@ -893,81 +445,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/credstore.json"
     },
     {
-      "metadata": "{\"name\": \"csi-inbound-SAP\", \"description\": \"Consumer Sales Intelligence Inbound\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/CSI\"}",
-      "path": "v1/developer/csi-inbound-sap.json",
-      "sha": "58a95d39d4ed363d6986f4731aad199e5a3ed73b",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/csi-inbound-sap.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/csi-inbound-sap.json"
-    },
-    {
-      "metadata": "{\"name\": \"csi-inventory-SAP\", \"description\": \"Consumer Sales Intelligence Inventory Visibility\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/CSI\"}",
-      "path": "v1/developer/csi-inventory-sap.json",
-      "sha": "b573fe2ec9fac2a1e835557601f9d998748dcecc",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/csi-inventory-sap.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/csi-inventory-sap.json"
-    },
-    {
-      "metadata": "{\"name\": \"csi-outbound-SAP\", \"description\": \"Consumer Sales Intelligence Outbound\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/CSI\"}",
-      "path": "v1/developer/csi-outbound-sap.json",
-      "sha": "bd438b1333adb78173d2d0bdcd63adab98e2ac07",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/csi-outbound-sap.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/csi-outbound-sap.json"
-    },
-    {
-      "metadata": "{\"name\": \"csi-product-SAP\", \"description\": \"Consumer Sales Intelligence Product\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/CSI\"}",
-      "path": "v1/developer/csi-product-sap.json",
-      "sha": "08c0d0bbd20c782509846a696178bfd061272f54",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/csi-product-sap.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/csi-product-sap.json"
-    },
-    {
-      "metadata": "{\"name\": \"csi-sam-SAP\", \"description\": \"Consumer Sales Intelligence Sales Audit Manager\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/csi-sam-sap.json\"}",
-      "path": "v1/developer/csi-sam-sap.json",
-      "sha": "d2e7d53de13550f7bb3f6ce9bc4b7978d8b65520",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/csi-sam-sap.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/csi-sam-sap.json"
-    },
-    {
       "metadata": "{\"name\": \"csi-site-SAP\", \"description\": \"Consumer Sales Intelligence Site\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/CSI\"}",
       "path": "v1/developer/csi-site-sap.json",
       "sha": "df7c41c8d9bcbf380f6d16c560ca6812814d6d77",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/csi-site-sap.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/csi-site-sap.json"
-    },
-    {
-      "metadata": "{\"name\": \"csi-supplierinsight-SAP\", \"description\": \"Consumer Sales Intelligence Supplier Direct Inventory Data\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/csi-supplierinsight-sap.json\"}",
-      "path": "v1/developer/csi-supplierinsight-sap.json",
-      "sha": "f597d6ead0e7b843f8d5cbec9cf129dea9697d64",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/csi-supplierinsight-sap.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/csi-supplierinsight-sap.json"
-    },
-    {
-      "metadata": "{\"name\": \"csi-tlogcollector-receiver-SAP\", \"description\": \"Consumer Sales Intelligence TLOG Collector & Receiver\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/csi-tlogcollector-receiver-sap.json\"}",
-      "path": "v1/developer/csi-tlogcollector-receiver-sap.json",
-      "sha": "6d9aac22e9938e6b660736b0d9558824907cf561",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/csi-tlogcollector-receiver-sap.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/csi-tlogcollector-receiver-sap.json"
-    },
-    {
-      "metadata": "{\"name\": \"cso\", \"description\": \"SAP Supply Base Optimization\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SBO_OD/12b5b039d57b4236a95baf765f7ba719/48a6b63cf4da4ddd9217eb40cb4e4e19.html?q=SAP%20Supply%20Base%20Optimization\"}",
-      "path": "v1/developer/cso.json",
-      "sha": "68c877d27ceb70068a9b68e43395c4c75b963869",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/cso.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cso.json"
-    },
-    {
-      "metadata": "{\"name\": \"custom-domain-manager\", \"description\": \"Custom Domain Service\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/CUSTOM_DOMAINS\"}",
-      "path": "v1/developer/custom-domain-manager.json",
-      "sha": "0dd820f766b8090e71b37164d296e80c95f02b4c",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/custom-domain-manager.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/custom-domain-manager.json"
-    },
-    {
-      "metadata": "{\"name\": \"customer-data-cloud\", \"description\": \"SAP Customer Identity and Access Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD\"}",
-      "path": "v1/developer/customer-data-cloud.json",
-      "sha": "1eda7a7b650f00f1462f9e9711beb6f7b8800860",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/customer-data-cloud.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/customer-data-cloud.json"
     },
     {
       "metadata": "{\"name\": \"customer-order-sourcing-app\", \"description\": \"SAP Customer Order Sourcing\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_CUSTOMER_ORDER_SOURCING/Cloud/\"}",
@@ -991,13 +473,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/cws.json"
     },
     {
-      "metadata": "{\"name\": \"das-application\", \"description\": \"Joule\", \"deprecated\": false, \"link\": \"https://help.sap.com/joule\"}",
-      "path": "v1/developer/das-application.json",
-      "sha": "8abab1ba549a46eb712c546c64341aea208f1573",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/das-application.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/das-application.json"
-    },
-    {
       "metadata": "{\"name\": \"data-analytics-osb\", \"description\": \"SAP Datasphere\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/index.html#/serviceCatalog/sap-datasphere\"}",
       "path": "v1/developer/data-analytics-osb.json",
       "sha": "8881ecbb2386d39da8a057e549efce027e7d8fe4",
@@ -1012,32 +487,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/data-archiving-service-saas-registry-application.json"
     },
     {
-      "metadata": "{\"name\": \"data-attribute-recommendation-trial\", \"description\": \"Data Attribute Recommendation\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/data-attribute-recommendation\"}",
-      "path": "v1/developer/data-attribute-recommendation-trial.json",
-      "sha": "805a8512fd1d219189fe24b29019e63183049974",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/data-attribute-recommendation-trial.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/data-attribute-recommendation-trial.json"
-    },
-    {
       "metadata": "{\"name\": \"data-attribute-recommendation\", \"description\": \"Data Attribute Recommendation\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/data-attribute-recommendation\"}",
       "path": "v1/developer/data-attribute-recommendation.json",
       "sha": "79f784578bc8054a14c7d0968f9fb8e4cce40b13",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/data-attribute-recommendation.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/data-attribute-recommendation.json"
-    },
-    {
-      "metadata": "{\"name\": \"data-custodian\", \"description\": \"SAP Data Custodian Central Key Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/538dde61cf134c89bda1c31100a6c0e1/latest/en-US/350b4a25b47242e9b7091954f557b46b.html\"}",
-      "path": "v1/developer/data-custodian.json",
-      "sha": "cfe989d42ec9951e799918880142bab47f5ccd45",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/data-custodian.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/data-custodian.json"
-    },
-    {
-      "metadata": "{\"name\": \"data-intelligence\", \"description\": \"SAP Data Intelligence\", \"deprecated\": true, \"link\": \"https://api.sap.com/package/SAPDataIntelligenceCloud/rest\"}",
-      "path": "v1/developer/data-intelligence.json",
-      "sha": "b0c27f7a951c5ceba16f8a26cab06acae3ad2fd7",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/data-intelligence.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/data-intelligence.json"
     },
     {
       "metadata": "{\"name\": \"data-lifecycle-service-saas-registry-application\", \"description\": \"Application to generate reports on archived data\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/data-lifecycle-service-saas-registry-application.json\"}",
@@ -1047,46 +501,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/data-lifecycle-service-saas-registry-application.json"
     },
     {
-      "metadata": "{\"name\": \"data-privacy-integration-application\", \"description\": \"Data Privacy Integration\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/data-privacy-integration\"}",
-      "path": "v1/developer/data-privacy-integration-application.json",
-      "sha": "8f761eb2134511d53c51ee4646d9e10536311174",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/data-privacy-integration-application.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/data-privacy-integration-application.json"
-    },
-    {
-      "metadata": "{\"name\": \"data-privacy-integration-service\", \"description\": \"Data Privacy Integration\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/data-privacy-integration\"}",
-      "path": "v1/developer/data-privacy-integration-service.json",
-      "sha": "81c8f676b985db104ca4dec6623c5950b2430356",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/data-privacy-integration-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/data-privacy-integration-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"dataenrichment-business-partner\", \"description\": \"Data Enrichment Service\", \"deprecated\": false, \"link\": \"https://help.sap.com/doc/ffa27d7844f84f86b6af40b3f73a7ee6/latest/en-US/loiob0ae78ea148b445989d87f062fa39602_b0ae78ea148b445989d87f062fa39602.pdf\"}",
-      "path": "v1/developer/dataenrichment-business-partner.json",
-      "sha": "ec6e1d71a046c4779bda72d1ea5920918850f8b3",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dataenrichment-business-partner.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dataenrichment-business-partner.json"
-    },
-    {
       "metadata": "{\"name\": \"dateandtime\", \"description\": \"Date and Time\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/date-and-time\"}",
       "path": "v1/developer/dateandtime.json",
       "sha": "ce223cf619882b6aecc47ba4029aed74c4ec0273",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dateandtime.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dateandtime.json"
-    },
-    {
-      "metadata": "{\"name\": \"decentralized-identity-management\", \"description\": \"Decentralized Identity Verification\", \"deprecated\": false, \"link\": \"https://www.sap.com/about/trust-center/agreements/cloud/cloud-services.html?tag=language:english&search=Supplement%20Business%20Technology%20Platform&sort=latest_desc\"}",
-      "path": "v1/developer/decentralized-identity-management.json",
-      "sha": "4b98491c84f36d9f4c5a486273621d8af0853612",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/decentralized-identity-management.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/decentralized-identity-management.json"
-    },
-    {
-      "metadata": "{\"name\": \"der-ctest-api\", \"description\": \"SAP Distributed Energy Resources Test\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/Cloud_for_Utilities_Foundation/Cloud\"}",
-      "path": "v1/developer/der-ctest-api.json",
-      "sha": "b4231c10da2fce231133d6a1cd1b033075c56533",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/der-ctest-api.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/der-ctest-api.json"
     },
     {
       "metadata": "{\"name\": \"der-customer-test\", \"description\": \"SAP Distributed Energy Resources Test\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/Cloud_for_Utilities_Foundation/Cloud\"}",
@@ -1101,34 +520,6 @@
       "sha": "83887a5e71123ffc8983362bb506b4e1d9763ae3",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/destination.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/destination.json"
-    },
-    {
-      "metadata": "{\"name\": \"dfo\", \"description\": \"SAP Order Management for Sourcing and Availability\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_Order_Management_for_Sourcing_and_Availability/SHIP/en-US\"}",
-      "path": "v1/developer/dfo.json",
-      "sha": "800271dcbdb8efa5d9e3cbd54424491673aca109",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dfo.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dfo.json"
-    },
-    {
-      "metadata": "{\"name\": \"dfs\", \"description\": \"Demand Forecasting Service\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dfs.json\"}",
-      "path": "v1/developer/dfs.json",
-      "sha": "2e07e4f88dd424f3fcc4f828bd4cfcf756b7162f",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dfs.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dfs.json"
-    },
-    {
-      "metadata": "{\"name\": \"di-api-service\", \"description\": \"Data Ingestion for Industry Cloud Solutions\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/DI_ICS\"}",
-      "path": "v1/developer/di-api-service.json",
-      "sha": "0d1723c398d4dc202e4c845c66f1ec1db1c1d948",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/di-api-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/di-api-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"di-api\", \"description\": \"Data Space Integration API Access\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/integration-suite?region=all&tab=service_plan\"}",
-      "path": "v1/developer/di-api.json",
-      "sha": "6079206865c2e3388ca4c19ed8deba1dda2d2fec",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/di-api.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/di-api.json"
     },
     {
       "metadata": "{\"name\": \"di\", \"description\": \"Data Ingestion for Industry Cloud Solutions\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/DI_ICS\"}",
@@ -1152,41 +543,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/digital-manufacturing-services.json"
     },
     {
-      "metadata": "{\"name\": \"digitalpayments-demo-m2m\", \"description\": \"Enables business solutions to support credit card and further real-time payments (e.g. PayPal) - for tests\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/DIGITALPAYMENTS\"}",
-      "path": "v1/developer/digitalpayments-demo-m2m.json",
-      "sha": "777b98f85082385a6713888cb76174639e975c80",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/digitalpayments-demo-m2m.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/digitalpayments-demo-m2m.json"
-    },
-    {
-      "metadata": "{\"name\": \"digitalpayments-demo\", \"description\": \"SAP digital payments add-on Demo\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/DIGITALPAYMENTS\"}",
-      "path": "v1/developer/digitalpayments-demo.json",
-      "sha": "e1d39f86a87041062f10d533d24fd2bab976746a",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/digitalpayments-demo.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/digitalpayments-demo.json"
-    },
-    {
-      "metadata": "{\"name\": \"digitalpayments-m2m\", \"description\": \"Enables business solutions to support credit card and further real-time payments (e.g. PayPal) - for productive usage\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/DIGITALPAYMENTS\"}",
-      "path": "v1/developer/digitalpayments-m2m.json",
-      "sha": "9f9c277ebcc584da4e797c59e3e109fefc916080",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/digitalpayments-m2m.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/digitalpayments-m2m.json"
-    },
-    {
-      "metadata": "{\"name\": \"digitalpayments-partner\", \"description\": \"Partner Test App provides you an environment for performing end-to-end tests during the implementation project of connecting your PSP adapter to SAP digital payments add-on. It provides all features to simulate a connection of a consumer application to an SAP digital payments add-on system. Partner Test App is not intended for productive usage.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/DIGITALPAYMENTS\"}",
-      "path": "v1/developer/digitalpayments-partner.json",
-      "sha": "561eb921a7059f0f101a4c292b435ef0a5d18694",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/digitalpayments-partner.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/digitalpayments-partner.json"
-    },
-    {
-      "metadata": "{\"name\": \"digitalpayments\", \"description\": \"SAP digital payments add-on\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/DIGITALPAYMENTS\"}",
-      "path": "v1/developer/digitalpayments.json",
-      "sha": "6b9c1e36524b92c189a181f3ce4629836daa507a",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/digitalpayments.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/digitalpayments.json"
-    },
-    {
       "metadata": "{\"name\": \"document-classification\", \"description\": \"Document Classification\", \"deprecated\": false, \"link\": \"https://help.sap.com/dc\"}",
       "path": "v1/developer/document-classification.json",
       "sha": "3eda28f7d8c341b6f407c41b367f63739fb0edd3",
@@ -1201,53 +557,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/document-grounding.json"
     },
     {
-      "metadata": "{\"name\": \"document-information-extraction-application-ias\", \"description\": \"SAP Document AI\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/sap-document-ai\"}",
-      "path": "v1/developer/document-information-extraction-application-ias.json",
-      "sha": "7424d57497398d96448da551f632b331545d2c73",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/document-information-extraction-application-ias.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/document-information-extraction-application-ias.json"
-    },
-    {
-      "metadata": "{\"name\": \"document-information-extraction-application\", \"description\": \"SAP Document AI\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/sap-document-ai\"}",
-      "path": "v1/developer/document-information-extraction-application.json",
-      "sha": "85875020d58440ea20d68675cf9f1a93e21a030a",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/document-information-extraction-application.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/document-information-extraction-application.json"
-    },
-    {
-      "metadata": "{\"name\": \"document-information-extraction-trial-application\", \"description\": \"SAP Document AI\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/sap-document-ai\"}",
-      "path": "v1/developer/document-information-extraction-trial-application.json",
-      "sha": "11be26052db482b182ee090ed604337a56f2defa",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/document-information-extraction-trial-application.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/document-information-extraction-trial-application.json"
-    },
-    {
-      "metadata": "{\"name\": \"document-information-extraction-trial\", \"description\": \"SAP Document AI Trial\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/sap-document-ai\"}",
-      "path": "v1/developer/document-information-extraction-trial.json",
-      "sha": "05731543f98fd5fa122556aad027aab85cab8843",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/document-information-extraction-trial.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/document-information-extraction-trial.json"
-    },
-    {
       "metadata": "{\"name\": \"document-translation\", \"description\": \"SAP Translation Hub\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/sap-translation-hub\"}",
       "path": "v1/developer/document-translation.json",
       "sha": "7a21b00c8fb65f867d9bdb82299d7abee5c7224b",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/document-translation.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/document-translation.json"
-    },
-    {
-      "metadata": "{\"name\": \"dq-services\", \"description\": \"Data Quality Services\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/protected/index.html#/serviceCatalog/data-quality-services?commercialModel=payg&tab=feature&region=all\"}",
-      "path": "v1/developer/dq-services.json",
-      "sha": "b96ca42ee465f2c4b77defe85eaf38b65abbf526",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dq-services.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dq-services.json"
-    },
-    {
-      "metadata": "{\"name\": \"dqmmicroui\", \"description\": \"Data Quality Services UI\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/protected/index.html#/serviceCatalog/data-quality-services?commercialModel=payg&tab=feature&region=all\"}",
-      "path": "v1/developer/dqmmicroui.json",
-      "sha": "4a9314105adc8d8f9e58ff0fb3723681f83a88ac",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dqmmicroui.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dqmmicroui.json"
     },
     {
       "metadata": "{\"name\": \"drcc-app\", \"description\": \"Exchange electronic documents between business systems and external communication parties.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_DRC_CLOUD\"}",
@@ -1257,81 +571,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/drcc-app.json"
     },
     {
-      "metadata": "{\"name\": \"drcc\", \"description\": \"Exchange electronic documents between business systems and external communication parties.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_DRC_CLOUD\"}",
-      "path": "v1/developer/drcc.json",
-      "sha": "a157e09e8c510912c71c92457441b4adb5c13f56",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/drcc.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/drcc.json"
-    },
-    {
-      "metadata": "{\"name\": \"dvh-prod\", \"description\": \"SAP Digital Vehicle Hub\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/BTP/bf82e6b26456494cbdd197057c09979f/df532e8735eb4322b00bfc7e42f84e8d.html\"}",
-      "path": "v1/developer/dvh-prod.json",
-      "sha": "6f1fc289a426f2649027e09b956b990e084a1597",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dvh-prod.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dvh-prod.json"
-    },
-    {
       "metadata": "{\"name\": \"dvh-test-application\", \"description\": \"(Test) SAP Digital Vehicle Hub application represents the digital twin for any ground transportation object, which integrates and interacts seamlessly along the automotive & mobility value chain in the cloud.\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_DIGITAL_VEHICLE_HUB\"}",
       "path": "v1/developer/dvh-test-application.json",
       "sha": "bdbde875a9ab41bc45d31a22709aba468fdd93a0",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dvh-test-application.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dvh-test-application.json"
-    },
-    {
-      "metadata": "{\"name\": \"dvh-test\", \"description\": \"(Test) SAP Digital Vehicle Hub application represents the digital twin for any ground transportation object, which integrates and interacts seamlessly along the automotive & mobility value chain in the cloud.\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_DIGITAL_VEHICLE_HUB\"}",
-      "path": "v1/developer/dvh-test.json",
-      "sha": "0af3b4c67b9dca38879581459e89a551567fc89a",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dvh-test.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dvh-test.json"
-    },
-    {
-      "metadata": "{\"name\": \"dvh\", \"description\": \"SAP Digital Vehicle Hub\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_DIGITAL_VEHICLE_HUB\"}",
-      "path": "v1/developer/dvh.json",
-      "sha": "b18fb4153bc4055b852a60c519a00795d02b2c4b",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dvh.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dvh.json"
-    },
-    {
-      "metadata": "{\"name\": \"dvo-tnd\", \"description\": \"SAP Digital Vehicle Operations\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_DVO\"}",
-      "path": "v1/developer/dvo-tnd.json",
-      "sha": "fb8f820842225667dae480a87d8c668ede0ea6d6",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dvo-tnd.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dvo-tnd.json"
-    },
-    {
-      "metadata": "{\"name\": \"dvo\", \"description\": \"SAP Digital Vehicle Operations\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_DVO\"}",
-      "path": "v1/developer/dvo.json",
-      "sha": "aa6bdf9379e2820fad22edbfa06adbe9a418b501",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dvo.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dvo.json"
-    },
-    {
-      "metadata": "{\"name\": \"dynamic-forms-trial\", \"description\": \"SAP Dynamic Forms - Trial edition is a trial subscription to the SAP Dynamic Forms BTP Application, an all-in-one solution that allows users to create, manage, and use digital forms that change in real-time as they are being filled out. Designers will be guided through the steps required to create a data-driven and responsive form, and users will be guided through the steps required to complete forms based on these designs.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/dynamic-forms\"}",
-      "path": "v1/developer/dynamic-forms-trial.json",
-      "sha": "4c57d37ed87e9a645ab9eb4e1d5eb90db5befca6",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dynamic-forms-trial.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dynamic-forms-trial.json"
-    },
-    {
-      "metadata": "{\"name\": \"dynamic-forms\", \"description\": \"SAP Dynamic Forms\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/dynamic-forms\"}",
-      "path": "v1/developer/dynamic-forms.json",
-      "sha": "b76f8e20f2330388b4437770753c1020d1117878",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/dynamic-forms.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/dynamic-forms.json"
-    },
-    {
-      "metadata": "{\"name\": \"e-mobility-service\", \"description\": \"SAP E-Mobility\", \"deprecated\": false, \"link\": \"https://help.sap.com/emobility\"}",
-      "path": "v1/developer/e-mobility-service.json",
-      "sha": "0fd2b5dae4c9e7335e3699a82aaf1329b4002b6c",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/e-mobility-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/e-mobility-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"e-mobility\", \"description\": \"SAP E-Mobility\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_E_MOBILITY\"}",
-      "path": "v1/developer/e-mobility.json",
-      "sha": "1e4d8fc7a241ad345107aa91313a0f060c0bf7b9",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/e-mobility.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/e-mobility.json"
     },
     {
       "metadata": "{\"name\": \"eadesigner-service\", \"description\": \"SAP EA Designer, cloud edition\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
@@ -1355,13 +599,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/emsoauthservice-prod.json"
     },
     {
-      "metadata": "{\"name\": \"emsoauthservice-test\", \"description\": \"SAP Entitlement Management OAuth Service Test\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/d3788ee7411146a89e8aeb4802779eb7/1906/en-US/7c20aa72d52841ea9e7230731c0fa9ca.html\"}",
-      "path": "v1/developer/emsoauthservice-test.json",
-      "sha": "a05151afae748389aa3396fbd80b5af59d6497e3",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/emsoauthservice-test.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/emsoauthservice-test.json"
-    },
-    {
       "metadata": "{\"name\": \"enterprise-contract-assembly-dwc\", \"description\": \"SAP Enterprise Contract Assembly\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/enterprise-contract-assembly-dwc.json\"}",
       "path": "v1/developer/enterprise-contract-assembly-dwc.json",
       "sha": "f026b74dfb3196c96763496a074b3769567a6f92",
@@ -1376,53 +613,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/enterprise-messaging-hub.json"
     },
     {
-      "metadata": "{\"name\": \"enterprise-messaging\", \"description\": \"Event Mesh\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/event-mesh\"}",
-      "path": "v1/developer/enterprise-messaging.json",
-      "sha": "9072531b19eaeffeac3a03e75fdef13aaad44d5c",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/enterprise-messaging.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/enterprise-messaging.json"
-    },
-    {
-      "metadata": "{\"name\": \"EnterpriseThreatDetectionCloud\", \"description\": \"SAP Enterprise Threat Detection, Cloud Edition\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_ENTERPRISE_THREAT_DETECTION_CLOUD_EDITION/SHIP/en-US\"}",
-      "path": "v1/developer/enterprisethreatdetectioncloud.json",
-      "sha": "b51cb761b04481e7b63cc2903c4f798c7f039a65",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/enterprisethreatdetectioncloud.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/enterprisethreatdetectioncloud.json"
-    },
-    {
-      "metadata": "{\"name\": \"EnterpriseThreatDetectionCloudMonitoring\", \"description\": \"SAP Enterprise Threat Detection, Cloud Edition, Security Monitoring\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_ENTERPRISE_THREAT_DETECTION_CLOUD_EDITION/SHIP/en-US\"}",
-      "path": "v1/developer/enterprisethreatdetectioncloudmonitoring.json",
-      "sha": "d91b9e86c193d3c6818b30ca586afc6a8a6ede40",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/enterprisethreatdetectioncloudmonitoring.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/enterprisethreatdetectioncloudmonitoring.json"
-    },
-    {
-      "metadata": "{\"name\": \"EPA-CAS\", \"description\": \"SAP Cloud Application Services\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/RISE_WITH_SAP_PRIVATE_CLOUD_EDITION#operate_task-operations\"}",
-      "path": "v1/developer/epa-cas.json",
-      "sha": "a87c4086b1968b1ffb46e7f303428faac595adda",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epa-cas.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epa-cas.json"
-    },
-    {
-      "metadata": "{\"name\": \"epd-cm-prod\", \"description\": \"A SaaS application for SAP IPD that lets you to describe the product´s composition at each life cycle phase to track relevant milestones.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD/25ea55f99fae44a78c01dead5c1771cb/a3b24e2f1bc141d7a68bd5d5b386a3f6.html\"}",
-      "path": "v1/developer/epd-cm-prod.json",
-      "sha": "4f8116d54143730e0dcfc516a6c0baf50b61f743",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-cm-prod.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-cm-prod.json"
-    },
-    {
       "metadata": "{\"name\": \"epd-cm-service\", \"description\": \"A SaaS application for SAP IPD that lets you to describe the product´s composition at each life cycle phase to track relevant milestones.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD/25ea55f99fae44a78c01dead5c1771cb/a3b24e2f1bc141d7a68bd5d5b386a3f6.html\"}",
       "path": "v1/developer/epd-cm-service.json",
       "sha": "7b4f12f4049a67295b45753ed0286fe14b54824f",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-cm-service.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-cm-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"epd-collaboration-prod\", \"description\": \"Collaboration\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
-      "path": "v1/developer/epd-collaboration-prod.json",
-      "sha": "ec14d10c1ea1306f4e88e7c8e9c5d9804ca46385",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-collaboration-prod.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-collaboration-prod.json"
     },
     {
       "metadata": "{\"name\": \"epd-common-app\", \"description\": \"A SaaS application for SAP IPD that is used by most of SAP Integrated Product Development foundation capabilities to manage the teams via role collections.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
@@ -1432,34 +627,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-common-app.json"
     },
     {
-      "metadata": "{\"name\": \"epd-common\", \"description\": \"A SaaS application for SAP IPD that is used by most of SAP Integrated Product Development foundation capabilities to manage the teams via role collections.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
-      "path": "v1/developer/epd-common.json",
-      "sha": "8393e076d65b1c57fd0266be53a84ba9bd533ddf",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-common.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-common.json"
-    },
-    {
-      "metadata": "{\"name\": \"epd-engineering-application\", \"description\": \"Engineering\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/PLM_EPD\"}",
-      "path": "v1/developer/epd-engineering-application.json",
-      "sha": "df8b652ef364f6c095ad1cf13106c34ee753028e",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-engineering-application.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-engineering-application.json"
-    },
-    {
-      "metadata": "{\"name\": \"epd-engineering\", \"description\": \"Engineering\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
-      "path": "v1/developer/epd-engineering.json",
-      "sha": "0fa8f2a61fe27c50f13c328fecb4b68c8e09209f",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-engineering.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-engineering.json"
-    },
-    {
-      "metadata": "{\"name\": \"epd-formulation-app\", \"description\": \"A SaaS application for SAP IPD that lets recipe developers in the food and beverage, consumer products, chemical and life science industries create and update recipes throughout the product life cycle and hand them over to manufacturing.\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/PLM_EPD\"}",
-      "path": "v1/developer/epd-formulation-app.json",
-      "sha": "ed21bf66c377071e3c37314d7e36fee02cca4175",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-formulation-app.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-formulation-app.json"
-    },
-    {
       "metadata": "{\"name\": \"epd-formulation-service\", \"description\": \"Formulation\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
       "path": "v1/developer/epd-formulation-service.json",
       "sha": "398149246b973700cd25b1023bff4973e9d309ed",
@@ -1467,39 +634,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-formulation-service.json"
     },
     {
-      "metadata": "{\"name\": \"epd-handover-service\", \"description\": \"A capability of SAP Integrated Product Development that facilitates you to plan and initiate handover of an engineering bill of material (EBOM) to a manufacturing bill of material (MBOM) in the product lifecycle management (PLM) process.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD/e1cc68eef48d4495a30beb0f1d33b327/6740772e16cc44d696cdf3824ce73bce.html\"}",
-      "path": "v1/developer/epd-handover-service.json",
-      "sha": "42ef9cd338e5768f628c562d1158c717eaa28e15",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-handover-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-handover-service.json"
-    },
-    {
       "metadata": "{\"name\": \"epd-handover\", \"description\": \"A SaaS application for IPD that lets you plan and initiate the handover of an engineering structure (Product Structure, engineering bill of material (EBOM) or Recipe) to a manufacturing structure (manufacturing bill of material (MBOM) and Routing).\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD/e1cc68eef48d4495a30beb0f1d33b327/6740772e16cc44d696cdf3824ce73bce.html\"}",
       "path": "v1/developer/epd-handover.json",
       "sha": "3c6661b3c50c81faf03f6b0bea865f5b0c1de7d1",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-handover.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-handover.json"
-    },
-    {
-      "metadata": "{\"name\": \"epd-inm-service\", \"description\": \"[Deprecated] Product Innovation Management\", \"deprecated\": true, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
-      "path": "v1/developer/epd-inm-service.json",
-      "sha": "0d3dd0490de528bf34755d50bbe810a44aeb809c",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-inm-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-inm-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"epd-inm\", \"description\": \"[Deprecated] Product Innovation Management\", \"deprecated\": true, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
-      "path": "v1/developer/epd-inm.json",
-      "sha": "0e72cf723e1287e24762ae91148f26fb0d6f84c0",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-inm.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-inm.json"
-    },
-    {
-      "metadata": "{\"name\": \"epd-insights-app\", \"description\": \"Insights\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
-      "path": "v1/developer/epd-insights-app.json",
-      "sha": "110f598028c8757ffa8df7f9cb0498c161320053",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-insights-app.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-insights-app.json"
     },
     {
       "metadata": "{\"name\": \"epd-insights\", \"description\": \"Insights\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
@@ -1516,13 +655,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-plmfoundation-prod.json"
     },
     {
-      "metadata": "{\"name\": \"epd-prod\", \"description\": \"[Deprecated] SAP Enterprise Product Development\", \"deprecated\": true, \"link\": \"https://help.sap.com/docs/PLM_EPD/1bfdb8b2f0264b66a818a2a889ee8c31/afcc451199944ad6a21530fa7169145b.html\"}",
-      "path": "v1/developer/epd-prod.json",
-      "sha": "53ddc72eb02263b6ec7b1de35745b0c36b38609c",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-prod.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-prod.json"
-    },
-    {
       "metadata": "{\"name\": \"epd-product-data-integration-service\", \"description\": \"Product Data Integration\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
       "path": "v1/developer/epd-product-data-integration-service.json",
       "sha": "8d142c09be948adf8c5939445f7fd2b968101ea6",
@@ -1537,39 +669,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-product-data-integration.json"
     },
     {
-      "metadata": "{\"name\": \"epd-product-structure-service\", \"description\": \"Enterprise Product Structure\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD/e1cc68eef48d4495a30beb0f1d33b327/7f50f463a40249cb8b85fcb941ba4683.html\"}",
-      "path": "v1/developer/epd-product-structure-service.json",
-      "sha": "a47655406ea9da88b0afd1424ebb8f76943fec23",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-product-structure-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-product-structure-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"epd-product-structure\", \"description\": \"Enterprise Product Structure\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD/e1cc68eef48d4495a30beb0f1d33b327/7f50f463a40249cb8b85fcb941ba4683.html\"}",
-      "path": "v1/developer/epd-product-structure.json",
-      "sha": "bfba1a0c4c1098efda85c74c39ce925af0f3ee03",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-product-structure.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-product-structure.json"
-    },
-    {
-      "metadata": "{\"name\": \"epd-specification\", \"description\": \"Specification Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/PLM_EPD\"}",
-      "path": "v1/developer/epd-specification.json",
-      "sha": "1d00221b8abe12acdf1354f329fbb8f695627d2e",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-specification.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-specification.json"
-    },
-    {
       "metadata": "{\"name\": \"epd-specmgmt\", \"description\": \"Specification Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
       "path": "v1/developer/epd-specmgmt.json",
       "sha": "dbc0e1ae1f603a34ef23afe490ab327e4ea26dc7",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-specmgmt.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-specmgmt.json"
-    },
-    {
-      "metadata": "{\"name\": \"epd-status-management-prod\", \"description\": \"Admin Functions\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
-      "path": "v1/developer/epd-status-management-prod.json",
-      "sha": "e993def2c00162ec87f341e5ab9e132a39a70656",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epd-status-management-prod.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-status-management-prod.json"
     },
     {
       "metadata": "{\"name\": \"epd-visualization\", \"description\": \"Import, manage and connect 3D data to business data.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/PLM_EPD\"}",
@@ -1579,95 +683,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epd-visualization.json"
     },
     {
-      "metadata": "{\"name\": \"epdc-collaboration-prod\", \"description\": \"Collaboration\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/PLM_EPD\"}",
-      "path": "v1/developer/epdc-collaboration-prod.json",
-      "sha": "8b40e32877a05158121d12c82587bd107403fafa",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/epdc-collaboration-prod.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/epdc-collaboration-prod.json"
-    },
-    {
-      "metadata": "{\"name\": \"equipment-services-cockpit\", \"description\": \"Equipment Services Cockpit supports your technical services and maintenance business for complex Industrial Assets. It harmonizes the end-to-end process flow between SAP and non-SAP solutions. The service situation is completely transparent and visible. Enhances service efficiency by utilizing intelligent service planning and complements capabilities for service planners.\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_EQUIPMENT_SERVICES_COCKPIT/latest/en-US\"}",
-      "path": "v1/developer/equipment-services-cockpit.json",
-      "sha": "5f81b67d9f1d0503e3747fefd0c91193439c1da8",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/equipment-services-cockpit.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/equipment-services-cockpit.json"
-    },
-    {
-      "metadata": "{\"name\": \"etd-cloud-data-retrieval-service\", \"description\": \"SAP Enterprise Threat Detection, Cloud Edition, Data Retriever\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/55d8d4d47bd2424da73e37bd12acdd0d/SHIP/en-US\"}",
-      "path": "v1/developer/etd-cloud-data-retrieval-service.json",
-      "sha": "cdba2169302dbc13c78754976f091df38ba4e18d",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/etd-cloud-data-retrieval-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/etd-cloud-data-retrieval-service.json"
-    },
-    {
       "metadata": "{\"name\": \"etd-cloud-logcollector-service\", \"description\": \"SAP Enterprise Threat Detection, Cloud Edition, Log Collector\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/08a58a7facf34bf58077657c625187e3/SHIP/en-US\"}",
       "path": "v1/developer/etd-cloud-logcollector-service.json",
       "sha": "a18eb22556efa32a7913262dc212139b61752d76",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/etd-cloud-logcollector-service.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/etd-cloud-logcollector-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"event-broker\", \"description\": \"SAP Cloud Application Event Hub\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/search/events\"}",
-      "path": "v1/developer/event-broker.json",
-      "sha": "bd62b4d8907e954eecc5daff8c308abcbd12895e",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/event-broker.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/event-broker.json"
-    },
-    {
-      "metadata": "{\"name\": \"event-mesh-message-client\", \"description\": \"Provides access to message client of Event Mesh capability of Integration Suite. You need this service instance to create a message client that will let you publish and consume events.\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/integration-suite?region=all&tab=service_plan\"}",
-      "path": "v1/developer/event-mesh-message-client.json",
-      "sha": "1af1f877d9f120131b0454d5625d1f62f471c7b9",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/event-mesh-message-client.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/event-mesh-message-client.json"
-    },
-    {
-      "metadata": "{\"name\": \"event-mesh-sap2sap\", \"description\": \"SAP Cloud Application Event Hub\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/search/events\"}",
-      "path": "v1/developer/event-mesh-sap2sap.json",
-      "sha": "6e5a40dc36ddb6120503ec33ff78129af6205c87",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/event-mesh-sap2sap.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/event-mesh-sap2sap.json"
-    },
-    {
-      "metadata": "{\"name\": \"Excise-Tax-Service\", \"description\": \"SAP Excise Tax Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/doc/7b815af40979400c89edbb0726e17500/SHIP/en-US/loio7b815af40979400c89edbb0726e17500.pdf\"}",
-      "path": "v1/developer/excise-tax-service.json",
-      "sha": "e9066d39b5087ebb908410d78eed9603bb2ed6e5",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/excise-tax-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/excise-tax-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"excisetaxga\", \"description\": \"SAP Excise Tax Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/EXCISE_TAX\"}",
-      "path": "v1/developer/excisetaxga.json",
-      "sha": "1a6e7783a389a2686a4fcf92dee9dba4eff9baf1",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/excisetaxga.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/excisetaxga.json"
-    },
-    {
-      "metadata": "{\"name\": \"execution-dmc-sap-quality\", \"description\": \"SAP Digital Manufacturing for execution, Test\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_DIGITAL_MANUFACTURING_CLOUD\"}",
-      "path": "v1/developer/execution-dmc-sap-quality.json",
-      "sha": "2fe9bca07b6ce27f490519b4495945f3151295dd",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/execution-dmc-sap-quality.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/execution-dmc-sap-quality.json"
-    },
-    {
-      "metadata": "{\"name\": \"execution-dmc-sap\", \"description\": \"SAP Digital Manufacturing for execution\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_DIGITAL_MANUFACTURING_CLOUD\"}",
-      "path": "v1/developer/execution-dmc-sap.json",
-      "sha": "4d7ba795cf7a90bb6ddd4861e493fd3a566d6ae4",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/execution-dmc-sap.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/execution-dmc-sap.json"
-    },
-    {
-      "metadata": "{\"name\": \"extension-center\", \"description\": \"Allows you to create, manage, configure extensions on SAP Business Technology Platform.\", \"deprecated\": false, \"link\": \"https://help.sap.com/doc/5e8107bf49684962b897217040398007/\"}",
-      "path": "v1/developer/extension-center.json",
-      "sha": "f5fdb9a2c6f7370e018007843b1ad669e80d0d66",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/extension-center.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/extension-center.json"
-    },
-    {
-      "metadata": "{\"name\": \"failure-mode-analytics\", \"description\": \"Failure Mode Analytics - provisioning-admin\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_PREDICTIVE_ASSET_INSIGHTS\"}",
-      "path": "v1/developer/failure-mode-analytics.json",
-      "sha": "15e6e1ddc19808677813ce3ee1754cc17107c192",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/failure-mode-analytics.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/failure-mode-analytics.json"
     },
     {
       "metadata": "{\"name\": \"farming\", \"description\": \"SAP Intelligent Agriculture\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_INTELLIGENT_AGRICULTURE\"}",
@@ -1691,13 +711,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/feature-flags.json"
     },
     {
-      "metadata": "{\"name\": \"financial-market-data-ecb\", \"description\": \"SAP Market Rates Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_CP_BUS_REUSE_SERVICE_MRM\"}",
-      "path": "v1/developer/financial-market-data-ecb.json",
-      "sha": "30455d1ba7bc0042704b89aa3f6098dcd2b807ef",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/financial-market-data-ecb.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/financial-market-data-ecb.json"
-    },
-    {
       "metadata": "{\"name\": \"grc-businesscontenthub\", \"description\": \"GRC Content Hub service\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/489dc5cf7e914e05b2741116f34e56d8/1.0/en-US\"}",
       "path": "v1/developer/grc-businesscontenthub.json",
       "sha": "cd0e1f6686ea6b2c4850964d440c2dec8337be95",
@@ -1719,20 +732,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/grc-data-consolidation.json"
     },
     {
-      "metadata": "{\"name\": \"grc-dsr\", \"description\": \"GRC Data Subject Rights service\", \"deprecated\": false, \"link\": \"https://help.sap.com/spg\"}",
-      "path": "v1/developer/grc-dsr.json",
-      "sha": "afafdc5cb55a81fec6ec99a254c792d1f81c1625",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/grc-dsr.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/grc-dsr.json"
-    },
-    {
-      "metadata": "{\"name\": \"grc-iag-api\", \"description\": \"SAP Cloud Identity Access Governance\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_CLOUD_IDENTITY_ACCESS_GOVERNANCE\"}",
-      "path": "v1/developer/grc-iag-api.json",
-      "sha": "a0e778ac4c5b6a15dbeffd5d44f5da3837d6ed73",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/grc-iag-api.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/grc-iag-api.json"
-    },
-    {
       "metadata": "{\"name\": \"grc-issueandremediationmanagement\", \"description\": \"GRC Issue Management and Remediation service\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/489dc5cf7e914e05b2741116f34e56d8/1.0/en-US\"}",
       "path": "v1/developer/grc-issueandremediationmanagement.json",
       "sha": "b33c4ce04dacf87aebc7e3000c89bd1ffaf4d02b",
@@ -1745,34 +744,6 @@
       "sha": "a2db39af596f7d7a04fccaeb1e64f96c5d5a4fd9",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/grc-record-service.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/grc-record-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"grc-risk-service\", \"description\": \"GRC Risk service\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/489dc5cf7e914e05b2741116f34e56d8/1.0/en-US\"}",
-      "path": "v1/developer/grc-risk-service.json",
-      "sha": "e62d374767f3b0c2acc5323539c7f6b4b42254aa",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/grc-risk-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/grc-risk-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"grcdpg\", \"description\": \"Provides a privacy governance solution that helps customers to stay compliant with data protection and privacy regulations.\", \"deprecated\": false, \"link\": \"https://help.sap.com/spg\"}",
-      "path": "v1/developer/grcdpg.json",
-      "sha": "eb90464a0063739a9cc0958f8a9b6d027efd0d7f",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/grcdpg.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/grcdpg.json"
-    },
-    {
-      "metadata": "{\"name\": \"grcfcm\", \"description\": \"SAP Risk and Assurance Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/FINANCIAL_COMPLIANCE_CF/1.0/en-US\"}",
-      "path": "v1/developer/grcfcm.json",
-      "sha": "86df5b2bcfc174759d8ed91b8e4955bf73ef5068",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/grcfcm.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/grcfcm.json"
-    },
-    {
-      "metadata": "{\"name\": \"green-ledger\", \"description\": \"SAP Green Ledger\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/green-ledger\"}",
-      "path": "v1/developer/green-ledger.json",
-      "sha": "bf4bb7357218b91b20a1161057344fd194c99912",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/green-ledger.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/green-ledger.json"
     },
     {
       "metadata": "{\"name\": \"greentoken-api\", \"description\": \"SAP Green Token\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/greentoken\"}",
@@ -1796,32 +767,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/grir-service-integration.json"
     },
     {
-      "metadata": "{\"name\": \"grir-service\", \"description\": \"SAP Goods and Invoice Receipt Reconciliation\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/grir-service.json\"}",
-      "path": "v1/developer/grir-service.json",
-      "sha": "dfb2ff83c83246df5059d89b2130325e580bb2f8",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/grir-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/grir-service.json"
-    },
-    {
       "metadata": "{\"name\": \"group-reporting-data-collection\", \"description\": \"Provide entry gate for all non S/4 data required for group closing purposes: manual data collection for financials and non financials, structured, semi-structured data, text.\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_Group_Reporting_Data_Collection\"}",
       "path": "v1/developer/group-reporting-data-collection.json",
       "sha": "ae46f9da8e8b7ed288fd722ef749b70133b9275c",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/group-reporting-data-collection.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/group-reporting-data-collection.json"
-    },
-    {
-      "metadata": "{\"name\": \"gtt-demo-live\", \"description\": \"As part of SAP Business Network Global Track and Trace, it enables you to capture, process, and store event messages with tracking information about highly-customizable business processes across your organization and business partners. It also provides you with an event-to-action engine that helps you automate your business processes.\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_LBN_GTT_OPTION/LBN/en-US\"}",
-      "path": "v1/developer/gtt-demo-live.json",
-      "sha": "2e6ff2ce0af4847c86e09bd10cf247a170076826",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/gtt-demo-live.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/gtt-demo-live.json"
-    },
-    {
-      "metadata": "{\"name\": \"gtt\", \"description\": \"As part of SAP Business Network Global Track and Trace, it enables you to capture, process, and store event messages with tracking information about highly-customizable business processes across your organization and business partners. It also provides you with an event-to-action engine that helps you automate your business processes.\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_LBN_GTT_OPTION/LBN/en-US\"}",
-      "path": "v1/developer/gtt.json",
-      "sha": "5ec7b94d8ce8b6c6e82a16598f239227d51f1da4",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/gtt.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/gtt.json"
     },
     {
       "metadata": "{\"name\": \"h2hchat-h2h-prod\", \"description\": \"SAP Collaboration Manager\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP%20Collaboration%20Manager\"}",
@@ -1838,41 +788,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/hana-cloud-tools.json"
     },
     {
-      "metadata": "{\"name\": \"hana-cloud\", \"description\": \"SAP HANA Cloud\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/sap-hana-cloud\"}",
-      "path": "v1/developer/hana-cloud.json",
-      "sha": "f9e5720e233e40001660f07479a687f97ecc9080",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/hana-cloud.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/hana-cloud.json"
-    },
-    {
-      "metadata": "{\"name\": \"hana-tenant-db\", \"description\": \"SAP HANA Tenant Database\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/BTP/65de2977205c403bbc107264b8eccf4b/5dd739823b824b539eee47b7860a00be.html\"}",
-      "path": "v1/developer/hana-tenant-db.json",
-      "sha": "39af45128ac39dd719a7f94a2317cf2e65841cdc",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/hana-tenant-db.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/hana-tenant-db.json"
-    },
-    {
-      "metadata": "{\"name\": \"hana\", \"description\": \"SAP HANA Schemas & HDI Containers\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/btp/sap-business-technology-platform/btp-getting-support\"}",
-      "path": "v1/developer/hana.json",
-      "sha": "a6753d7d2f74a0d4f51e322d3c03a81b455c1d6e",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/hana.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/hana.json"
-    },
-    {
-      "metadata": "{\"name\": \"hanatrial\", \"description\": \"SAP HANA Schemas & HDI Containers Trial\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/btp/sap-business-technology-platform/btp-getting-support\"}",
-      "path": "v1/developer/hanatrial.json",
-      "sha": "e65e718cc5410bb89f3ec7ae2cd569ff7668a50a",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/hanatrial.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/hanatrial.json"
-    },
-    {
-      "metadata": "{\"name\": \"health-indicator-calculation\", \"description\": \"Health Indicator Calculation - provisioning-admin\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/health-indicator-calculation.json\"}",
-      "path": "v1/developer/health-indicator-calculation.json",
-      "sha": "1f688d64aeda71fad4daf8dd5f9ec257abc2a0da",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/health-indicator-calculation.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/health-indicator-calculation.json"
-    },
-    {
       "metadata": "{\"name\": \"hl7-fhir-service\", \"description\": \"SAP Health Data Services for FHIR\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/sap-health-data-services-for-fhir\"}",
       "path": "v1/developer/hl7-fhir-service.json",
       "sha": "f71eb96a545e91e49224b4bbe7d7fcee16cd2651",
@@ -1887,67 +802,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/html5-apps-repo.json"
     },
     {
-      "metadata": "{\"name\": \"IADV-B2B-Library\", \"description\": \"SAP Integration Advisor B2B Library\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iadv-b2b-library.json\"}",
-      "path": "v1/developer/iadv-b2b-library.json",
-      "sha": "fcf9b3dc08f9603a987f772d02dbfb4228d764af",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iadv-b2b-library.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iadv-b2b-library.json"
-    },
-    {
-      "metadata": "{\"name\": \"iag\", \"description\": \"SAP Cloud Identity Access Governance\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_CLOUD_IDENTITY_ACCESS_GOVERNANCE\"}",
-      "path": "v1/developer/iag.json",
-      "sha": "0564c3786ef2cdd0997e57c90a5b6d2b4f53ac36",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iag.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iag.json"
-    },
-    {
-      "metadata": "{\"name\": \"iag_service_bridge\", \"description\": \"SAP Cloud Identity Access Governance\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_CLOUD_IDENTITY_ACCESS_GOVERNANCE\"}",
-      "path": "v1/developer/iag_service_bridge.json",
-      "sha": "febf60ce13e0f65cba14546dbfda8709cb27087a",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iag_service_bridge.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iag_service_bridge.json"
-    },
-    {
-      "metadata": "{\"name\": \"iagintg\", \"description\": \"SAP Cloud Identity Access Governance, integration edition\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_CLOUD_IDENTITY_ACCESS_GOVERNANCE\"}",
-      "path": "v1/developer/iagintg.json",
-      "sha": "f7bcd14539a5916ba0386f826b88f3ee505d62ce",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iagintg.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iagintg.json"
-    },
-    {
-      "metadata": "{\"name\": \"iam-analytics-services\", \"description\": \"Master Data Analytics\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_PREDICTIVE_ASSET_INSIGHTS\"}",
-      "path": "v1/developer/iam-analytics-services.json",
-      "sha": "2535abff93610c1e0de85ea5c55ba7b6f1fa07d4",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iam-analytics-services.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iam-analytics-services.json"
-    },
-    {
       "metadata": "{\"name\": \"iam_flp_iamlive\", \"description\": \"SAP Intelligent Asset Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_INTELLIGENT_ASSET_MANAGEMENT\"}",
       "path": "v1/developer/iam_flp_iamlive.json",
       "sha": "e86370f8caa6ae236cb82c1eea219d5b38b2f8bb",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iam_flp_iamlive.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iam_flp_iamlive.json"
-    },
-    {
-      "metadata": "{\"name\": \"iam_flp_iampoc\", \"description\": \"SAP Intelligent Asset Management - Test and Demo\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_INTELLIGENT_ASSET_MANAGEMENT\"}",
-      "path": "v1/developer/iam_flp_iampoc.json",
-      "sha": "969a2b8e5d4af2b88cffe70c576c0dec0639b381",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iam_flp_iampoc.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iam_flp_iampoc.json"
-    },
-    {
-      "metadata": "{\"name\": \"iam_flp_iampreview\", \"description\": \"SAP Intelligent Asset Management Preview\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_INTELLIGENT_ASSET_MANAGEMENT\"}",
-      "path": "v1/developer/iam_flp_iampreview.json",
-      "sha": "29313b7f9039b69b63c9f39d9049c0a3f3150690",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iam_flp_iampreview.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iam_flp_iampreview.json"
-    },
-    {
-      "metadata": "{\"name\": \"ibanservice\", \"description\": \"Check validity and get details of given IBAN number.\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/iban-service\"}",
-      "path": "v1/developer/ibanservice.json",
-      "sha": "f99e12ad32a6f800c9f8f46eac3e0e210ed9a6be",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/ibanservice.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ibanservice.json"
     },
     {
       "metadata": "{\"name\": \"icsm-integration-preprod\", \"description\": \"SAP Intelligent Clinical Supply Management (Non-Production)\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/S4_INTELLCLINICSUPPLYMGMT/latest/en-US\"}",
@@ -1957,32 +816,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/icsm-integration-preprod.json"
     },
     {
-      "metadata": "{\"name\": \"icsm-integration-prodvalidation\", \"description\": \"SAP Intelligent Clinical Supply Management (Non-Production Hotfix Testing)\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/S4_INTELLCLINICSUPPLYMGMT/latest/en-US\"}",
-      "path": "v1/developer/icsm-integration-prodvalidation.json",
-      "sha": "54b2a005980d02b7d9ac9a26ce54ca3d23b71e64",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/icsm-integration-prodvalidation.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/icsm-integration-prodvalidation.json"
-    },
-    {
       "metadata": "{\"name\": \"icsm-integration\", \"description\": \"SAP Intelligent Clinical Supply Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/S4_INTELLCLINICSUPPLYMGMT/latest/en-US\"}",
       "path": "v1/developer/icsm-integration.json",
       "sha": "f3d2a2df3850cb2e708ba111c2449aa2727c666c",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/icsm-integration.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/icsm-integration.json"
-    },
-    {
-      "metadata": "{\"name\": \"icsm-preprod\", \"description\": \"SAP Intelligent Clinical Supply Management (Non-Production)\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/S4_INTELLCLINICSUPPLYMGMT/latest/en-US\"}",
-      "path": "v1/developer/icsm-preprod.json",
-      "sha": "8c1c44e2c775d9b32b4432587674befeb6e1f477",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/icsm-preprod.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/icsm-preprod.json"
-    },
-    {
-      "metadata": "{\"name\": \"icsm-prodvalidation\", \"description\": \"SAP Intelligent Clinical Supply Management (Non-Production Hotfix Testing)\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/S4_INTELLCLINICSUPPLYMGMT/latest/en-US\"}",
-      "path": "v1/developer/icsm-prodvalidation.json",
-      "sha": "0f8fa7a015d44e6e0ae0e120c517b515250a2cee",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/icsm-prodvalidation.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/icsm-prodvalidation.json"
     },
     {
       "metadata": "{\"name\": \"icsm-sbnscc-preprod\", \"description\": \"Contract manufacturing organizations in the medical context are involved in the supply chain to outsource the labeling or packaging of medication for clinical studies. SAP Business Network Supply Chain Collaboration, clinical trials add-on is integrated in the manufacturing and distribution processes of the buyer and the supplier who want to ship clinical finished goods for trials to depots and clinical sites of the sponsoring organization.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/CMO_CLINICSUPPLYCHAIN_ADDON\"}",
@@ -1992,67 +830,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/icsm-sbnscc-preprod.json"
     },
     {
-      "metadata": "{\"name\": \"icsm-sbnscc\", \"description\": \"Contract manufacturing organizations in the medical context are involved in the supply chain to outsource the labeling or packaging of medication for clinical studies. SAP Business Network Supply Chain Collaboration, clinical trials add-on is integrated in the manufacturing and distribution processes of the buyer and the supplier who want to ship clinical finished goods for trials to depots and clinical sites of the sponsoring organization.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/CMO_CLINICSUPPLYCHAIN_ADDON\"}",
-      "path": "v1/developer/icsm-sbnscc.json",
-      "sha": "5fdf0b4fdbde694aea49dba28615641627e67496",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/icsm-sbnscc.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/icsm-sbnscc.json"
-    },
-    {
-      "metadata": "{\"name\": \"icsm\", \"description\": \"SAP Intelligent Clinical Supply Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/S4_INTELLCLINICSUPPLYMGMT/latest/en-US\"}",
-      "path": "v1/developer/icsm.json",
-      "sha": "3c2a89384eb0c0f7abadae8a46db8524c4807767",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/icsm.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/icsm.json"
-    },
-    {
-      "metadata": "{\"name\": \"identity\", \"description\": \"Cloud Identity Services\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/cloud-identity-services\"}",
-      "path": "v1/developer/identity.json",
-      "sha": "ecf76849e36f7117d295f0a6b6cc2c56bb3dbf93",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/identity.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/identity.json"
-    },
-    {
-      "metadata": "{\"name\": \"INFRA\", \"description\": \"Custom Domain Service\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/custom-domain\"}",
-      "path": "v1/developer/infra.json",
-      "sha": "2f0e751148dd28fea5c808e306a9d6442eea93bf",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/infra.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/infra.json"
-    },
-    {
-      "metadata": "{\"name\": \"integration-assessment\", \"description\": \"Integration Assessment\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/integration-suite/sap-integration-suite/310067e3e49342ddbe5a90c8f33a1910.html\"}",
-      "path": "v1/developer/integration-assessment.json",
-      "sha": "15f9f5e9efcc95cc2231e14546cdcd4770aa7ff9",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/integration-assessment.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/integration-assessment.json"
-    },
-    {
       "metadata": "{\"name\": \"integration-suite-advanced-event-mesh\", \"description\": \"Advanced event mesh for SAP Integration Suite is a complete event streaming, event management, and monitoring platform that incorporates best practices, expertise, and technology for event-driven architecture (EDA) on a single platform.\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/advanced-event-mesh\"}",
       "path": "v1/developer/integration-suite-advanced-event-mesh.json",
       "sha": "28a86e8da094c5cd679b24083dc92e3165b13450",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/integration-suite-advanced-event-mesh.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/integration-suite-advanced-event-mesh.json"
-    },
-    {
-      "metadata": "{\"name\": \"integrationsuite-trial\", \"description\": \"Integration Suite\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/index.html#/serviceCatalog/integration-suite\"}",
-      "path": "v1/developer/integrationsuite-trial.json",
-      "sha": "71681f433a905e00526accb03a61891be94e16b9",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/integrationsuite-trial.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/integrationsuite-trial.json"
-    },
-    {
-      "metadata": "{\"name\": \"integrationsuite\", \"description\": \"Integration Suite\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/index.html#/serviceCatalog/integration-suite\"}",
-      "path": "v1/developer/integrationsuite.json",
-      "sha": "dae86f96f49ca6479f4aea8c783735ca0f6c3a3c",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/integrationsuite.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/integrationsuite.json"
-    },
-    {
-      "metadata": "{\"name\": \"intelligent-product-recommendation\", \"description\": \"SAP Intelligent Product Recommendation\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_INTELLIGENT_PRODUCT_RECOMMENDATION\"}",
-      "path": "v1/developer/intelligent-product-recommendation.json",
-      "sha": "61a19477efa79341c3a5b95578077cacf3b868da",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/intelligent-product-recommendation.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/intelligent-product-recommendation.json"
     },
     {
       "metadata": "{\"name\": \"intelligent-situation-automation-app\", \"description\": \"Intelligent Situation Automation\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/serviceCatalog/intelligent-situation-automation\"}",
@@ -2069,32 +851,11 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ioa-api.json"
     },
     {
-      "metadata": "{\"name\": \"iot-bridge-services-demo\", \"description\": \"SAP Leonardo IoT Bridge Services - Test & Demo\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iot-bridge-services-demo.json\"}",
-      "path": "v1/developer/iot-bridge-services-demo.json",
-      "sha": "009263409038321e117105cd3eb480e817f78b89",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iot-bridge-services-demo.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iot-bridge-services-demo.json"
-    },
-    {
       "metadata": "{\"name\": \"iot-bridge-services-staging\", \"description\": \"SAP Leonardo IoT Bridge Services Staging\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iot-bridge-services-staging.json\"}",
       "path": "v1/developer/iot-bridge-services-staging.json",
       "sha": "6df7224492a11e4cef28251df8133ba609a11920",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iot-bridge-services-staging.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iot-bridge-services-staging.json"
-    },
-    {
-      "metadata": "{\"name\": \"iot-bridge-services\", \"description\": \"SAP Leonardo IoT Bridge Services\", \"deprecated\": false, \"link\": \"https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iot-bridge-services.json\"}",
-      "path": "v1/developer/iot-bridge-services.json",
-      "sha": "61682b3798d590ab2d6df73d8d74b3bcfbe348ce",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iot-bridge-services.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iot-bridge-services.json"
-    },
-    {
-      "metadata": "{\"name\": \"iot-bridge-staging\", \"description\": \"Run your business in an innovative digital business operations center.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_Leonardo_IoT\"}",
-      "path": "v1/developer/iot-bridge-staging.json",
-      "sha": "8833edb967977c376851464da7514dc7e1314331",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iot-bridge-staging.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iot-bridge-staging.json"
     },
     {
       "metadata": "{\"name\": \"iot-bridge\", \"description\": \"Run your business in an innovative digital business operations center.\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_Leonardo_IoT\"}",
@@ -2109,27 +870,6 @@
       "sha": "983cb6f4208c36bd26855768e73582ab0e452645",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iot.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iot.json"
-    },
-    {
-      "metadata": "{\"name\": \"iotae\", \"description\": \"SAP IoT\", \"deprecated\": false, \"link\": \"https://developers.sap.com/topics/iot-application-enablement.html#community\"}",
-      "path": "v1/developer/iotae.json",
-      "sha": "384fdb42a134650f2094ed277a2f8ae8ab1c30ef",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iotae.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iotae.json"
-    },
-    {
-      "metadata": "{\"name\": \"iotas\", \"description\": \"SAP IoT\", \"deprecated\": false, \"link\": \"https://help.sap.com/doc/f7254d7f9e0d4dc9b54a3f5f95987a2b/latest/en-US/leonardo_iot_fsd.pdf\"}",
-      "path": "v1/developer/iotas.json",
-      "sha": "efc81390bfa8ba95945bf80513bc2d2485255475",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iotas.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iotas.json"
-    },
-    {
-      "metadata": "{\"name\": \"iotdmi-fixed\", \"description\": \"SAP Digital Manufacturing for insights\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_DIGITAL_MANUFACTURING_INSIGHTS\"}",
-      "path": "v1/developer/iotdmi-fixed.json",
-      "sha": "3dfaf7d249f2eee4edc57d9e828f3a156f7455ef",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/iotdmi-fixed.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/iotdmi-fixed.json"
     },
     {
       "metadata": "{\"name\": \"iotdmi-testdemo\", \"description\": \"SAP Digital Manufacturing for insights Test & Demo\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/SAP_DIGITAL_MANUFACTURING_INSIGHTS\"}",
@@ -2153,13 +893,6 @@
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ipd.json"
     },
     {
-      "metadata": "{\"name\": \"ipf-application\", \"description\": \"SAP Industry Process Framework\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_IPF/SHIP/en-US\"}",
-      "path": "v1/developer/ipf-application.json",
-      "sha": "cc20efef6bc3745af0403bea8afb3891e7fde0e4",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/ipf-application.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/ipf-application.json"
-    },
-    {
       "metadata": "{\"name\": \"ipf-cdn-service\", \"description\": \"SAP Industry Process Framework\", \"deprecated\": false, \"link\": \"https://help.sap.com/viewer/product/SAP_IPF/SHIP/en-US\"}",
       "path": "v1/developer/ipf-cdn-service.json",
       "sha": "6c1cc89545957aa19caeb4cb90496a07ed1f5ec0",
@@ -2179,34 +912,6 @@
       "sha": "cc53954e94ff508306ddff9141af8d9e4cff0818",
       "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/irm-api-service.json",
       "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/irm-api-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"irm\", \"description\": \"SAP Intelligent Returns Management\", \"deprecated\": false, \"link\": \"https://help.sap.com/returns\"}",
-      "path": "v1/developer/irm.json",
-      "sha": "2af10ed6b7f58b5babbc9ecf77ea8b6860267204",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/irm.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/irm.json"
-    },
-    {
-      "metadata": "{\"name\": \"irpa-service\", \"description\": \"SAP Intelligent Robotic Process Automation\", \"deprecated\": false, \"link\": \"https://help.sap.com/docs/IRPA\"}",
-      "path": "v1/developer/irpa-service.json",
-      "sha": "6de479e7791aaf15f467ba8a2ef319987de49cb6",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/irpa-service.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/irpa-service.json"
-    },
-    {
-      "metadata": "{\"name\": \"IRPA\", \"description\": \"SAP Intelligent Robotic Process Automation\", \"deprecated\": false, \"link\": \"https://help.sap.com/doc/7d0be7dad2854adb9e7f6d440254d090/\"}",
-      "path": "v1/developer/irpa.json",
-      "sha": "71023675964e0358f6924c3393e0b2e5ea6264c3",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/irpa.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/irpa.json"
-    },
-    {
-      "metadata": "{\"name\": \"it-aiat001-prov\", \"description\": \"Integration Suite AWS IAT\", \"deprecated\": false, \"link\": \"https://discovery-center.cloud.sap/index.html#/serviceCatalog/integration-suite\"}",
-      "path": "v1/developer/it-aiat001-prov.json",
-      "sha": "39933e73b119029a5f25a5b4391d93c4d51e6797",
-      "raw_url": "https://raw.githubusercontent.com/SAP-samples/btp-service-metadata/main/v1/developer/it-aiat001-prov.json",
-      "html_url": "https://github.com/SAP-samples/btp-service-metadata/blob/main/v1/developer/it-aiat001-prov.json"
     },
     {
       "metadata": "{\"name\": \"it-prod\", \"description\": \"SAP Process Integration\", \"deprecated\": false, \"link\": \"https://www.sap.com/community/topics/cloud-integration.html\"}",
